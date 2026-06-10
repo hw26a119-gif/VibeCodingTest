@@ -1,0 +1,6 @@
+{
+  "name": "敵斬りゲーム",
+  "description": "現れる敵をスワイプやドラッグで斬り倒す、爽快なアクションゲームです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
