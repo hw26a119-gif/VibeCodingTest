@@ -172,7 +172,7 @@ export default function App() {
                   id="btn-play-game"
                 >
                   <Play className="h-5 w-5 fill-current" />
-                  <span>戦闘開始 (Start Slashing)</span>
+                  <span>戦闘開始</span>
                 </button>
               </div>
 
